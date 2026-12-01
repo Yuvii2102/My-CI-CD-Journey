@@ -1,4 +1,4 @@
-# Jenkins Shared Libraries – Complete Theory
+# Jenkins Shared Libraries  Complete Theory
 
 ## 1. Introduction to Jenkins Shared Libraries
 
